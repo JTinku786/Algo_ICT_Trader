@@ -16,7 +16,8 @@ export const STRATEGY_STATUS_OPTIONS: Array<{ value: StrategyStatus; label: stri
 export const LIVE_STRATEGIES_BY_MARKET: Record<StrategyMarket, string[]> = {
   us: ["S03", "S-CH10", "S16"],
   india: ["S03", "S-CH08", "S16"],
-  forex: ["IGS01V2_LondonLiqGrab_SweepReversal"],
+  // IGS01V2 was retired on 12 Oct 2026 (losing in demo); it is archived below.
+  forex: [],
 };
 
 export const REVERSAL_K1_STRATEGIES = ["1d","1h","30m"].map((tf)=>`REV-k1_reclaim3-OTE62-2R-TOUCH-${tf}`);
@@ -27,7 +28,12 @@ export const PAPER_STRATEGIES_BY_MARKET: Record<StrategyMarket, string[]> = {
   forex: ["MSS-REVERSAL-D1-M5-CLOSE",...REVERSAL_K1_STRATEGIES],
 };
 
-export const ARCHIVED_STRATEGIES = new Set(["S-ICT-IPDA-PD-ARRAY-PREVIOUS-SWING-V4"]);
+// Retired strategies keep their trade records and history; they just stop being
+// listed as Live or Paper.
+export const ARCHIVED_STRATEGIES = new Set([
+  "S-ICT-IPDA-PD-ARRAY-PREVIOUS-SWING-V4",
+  "IGS01V2_LondonLiqGrab_SweepReversal", // retired 12 Oct 2026
+]);
 
 /** "ALL", "US", "us", "INDIA", "FOREX" ... -> market key, or null for all markets. */
 export function strategyMarketKey(market: string | null | undefined): StrategyMarket | null {

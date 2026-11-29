@@ -34,7 +34,7 @@ const LANES: Record<string, { name: string; market: string; mode: string }> = {
   IFVG: { name: "IFVG×OB V1", market: "US options", mode: "paper" },
   K1: { name: "Reversal k1", market: "US + FX", mode: "paper · FX 1H live" },
   ICT: { name: "ICT S16 · S03 · S-CH08 · S-CH10", market: "India + US", mode: "live + paper" },
-  IGS: { name: "IGS01V2 London sweep", market: "FX", mode: "OANDA practice" },
+  IGS: { name: "IGS01V2 London sweep", market: "FX", mode: "retired (12 Oct 2026)" },
 };
 
 const RULE_LABELS: Record<string, string> = {
