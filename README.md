@@ -98,7 +98,7 @@ The **Agent Desk** tab shows every real-time strategy as one assembly line of si
 | 🛡️ **Risk** | Guards every entry | stop-before-entry cancels, OANDA live-gate blocks, stops on a 5m close beyond SL |
 | 📝 **Logger** | Writes everything down | every event + Discord alert deliveries |
 
-**Lanes on the desk:** Scalping OB×OB V4 · BPR×OB V3 · IFVG×OB V1 (US options, paper) · Reversal k1 (US + FX, FX 1H live on OANDA) · ICT S16 / S03 / S-CH08 / S-CH10 (India + US) · IGS01V2 London sweep (FX).
+**Lanes on the desk:** Scalping OB×OB V4 · BPR×OB V3 · IFVG×OB V1 (US options, paper) · Reversal k1 (US + FX, FX 1H live on OANDA) · ICT S16 / S03 / S-CH08 / S-CH10 (India + US) · IGS01V2 London sweep (FX, retired 12 Oct 2026).
 
 **How to use it:** pick **24h / 3 days / 7 days**. **Live** refreshes every 30 seconds. **Replay the window** plays the whole period back event by event — watch candidates arrive, get killed or passed, scored, traded and closed, with the R curve building up.
 

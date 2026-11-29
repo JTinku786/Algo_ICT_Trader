@@ -83,7 +83,7 @@ Jobs: forex ingest/repair, refresh-us/forex, minute-feed, reversal-us/forex (pap
 
 | Broker | Role |
 |---|---|
-| OANDA practice | Reversal k1 1H, IGS01V2 (killzone scan, hourly reconcile) |
+| OANDA practice | Reversal k1 1H. IGS01V2 retired 12 Oct 2026 (archived, no orders; trade history kept) |
 | Robinhood | US options entries/monitor; quote fallback |
 | Schwab | Market data only |
 | Angel One / Dhan / Groww | India live entries/exits; broker_sync for truth |
